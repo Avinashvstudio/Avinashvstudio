@@ -1,18 +1,31 @@
 <h1 align="center">Hey — I'm Avinash Vundakoti</h1>
 
 <p align="center">
-  Software developer · Web &amp; Android · Building products end to end
+  Software developer · Web, Android &amp; AI systems · Building products end to end
 </p>
 
 ---
 
 ### About
 
-I'm a Computer Science graduate from **SRM University AP**, now working as a professional developer across **web and mobile**.
+I'm a Computer Science graduate from **SRM University AP**, now working as a professional developer across **web, mobile, and local AI tooling**.
 
 I ship practical products — from Android apps and Firebase backends to React web apps with real auth, payments, and cloud data. I've freelanced with **SuiteWorks Tech** on AI, web, and mobile work, and I care about clean UX as much as solid engineering.
 
-Lately I've been contributing to production web platforms (exam simulators, dashboards, payment flows) and tightening security, APIs, and UI polish before ship.
+Recent focus: **biometrics / identity**, **mobile privacy**, **access control (RBAC)**, and **on-device ML** (speaker matching, speech-to-text).
+
+---
+
+### Featured projects
+
+| Repo | What it shows |
+|------|----------------|
+| [**VoiceMatcher**](https://github.com/Avinashvstudio/VoiceMatcher) | Local offline speaker matching, conference find, system-audio capture, on-device STT |
+| [**BioAtt-School-Management**](https://github.com/Avinashvstudio/BioAtt-School-Management) | School biometric attendance — Android + Firebase/Flask portals with role separation |
+| [**location-tracker**](https://github.com/Avinashvstudio/location-tracker) | Expo/Firebase live location sessions — permission UX & mobile-privacy surface |
+| [**RCA-Analyzer**](https://github.com/Avinashvstudio/RCA-Analyzer) | AI root-cause analysis: logs + alarms + postmortems via RAG |
+| [**document-scanner**](https://github.com/Avinashvstudio/document-scanner) | Credit-based document similarity with session auth and RBAC |
+| [**Encryption-Decryption-Tools-**](https://github.com/Avinashvstudio/Encryption-Decryption-Tools-) | Vite/React cipher lab (Caesar → educational RSA) |
 
 ---
 
@@ -47,9 +60,10 @@ Lately I've been contributing to production web platforms (exam simulators, dash
 
 ### Focus right now
 
-- Shipping **React + Node** web products with auth, payments, and cloud backends  
-- **Android / Kotlin** apps with Firebase  
-- Security hardening, clean UI, and production-ready polish  
+- **Biometrics & identity** tooling that runs locally (speaker matching, attendance)
+- **Mobile privacy** — permission flows, location/session telemetry, data minimization
+- Shipping **React + Node** and **Android / Kotlin** products with Firebase
+- Security hardening, clean UI, and production-ready polish
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Avinashvstudio&theme=dark&hide_border=true" alt="GitHub streak" />
