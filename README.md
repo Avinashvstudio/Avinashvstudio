@@ -4,15 +4,31 @@
   Software developer · Web, Android &amp; AI systems · Building products end to end
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/vundakoti-avinash-489b2a249/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="28" height="28" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://drive.google.com/file/d/1pxEFufgYKVBYLFhT44j-5gH3tAPQwP-g/view?usp=drive_link" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/googledrive/4285F4" width="28" height="28" alt="Resume" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/avinash_vundakoti/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="28" height="28" alt="Instagram" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:avinashvstudio@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="28" height="28" alt="Email" />
+  </a>
+</p>
+
 ---
 
 ### About
 
-I'm a Computer Science graduate from **SRM University AP**, now working as a professional developer across **web, mobile, and local AI tooling**.
+Computer Science graduate from **SRM University AP**. I build end-to-end products across **web, mobile, and local AI tooling** — Android apps, Firebase backends, React apps with real auth and payments, and on-device ML.
 
-I ship practical products — from Android apps and Firebase backends to React web apps with real auth, payments, and cloud data. I've freelanced with **SuiteWorks Tech** on AI, web, and mobile work, and I care about clean UX as much as solid engineering.
-
-Recent focus: **biometrics / identity**, **mobile privacy**, **access control (RBAC)**, and **on-device ML** (speaker matching, speech-to-text).
+Freelance work with **SuiteWorks Tech** (AI, web, mobile). Recent focus: **biometrics / identity**, **mobile privacy**, **RBAC**, and **on-device ML** (speaker matching, speech-to-text).
 
 ---
 
@@ -26,25 +42,6 @@ Recent focus: **biometrics / identity**, **mobile privacy**, **access control (R
 | [**RCA-Analyzer**](https://github.com/Avinashvstudio/RCA-Analyzer) | AI root-cause analysis: logs + alarms + postmortems via RAG |
 | [**document-scanner**](https://github.com/Avinashvstudio/document-scanner) | Credit-based document similarity with session auth and RBAC |
 | [**Encryption-Decryption-Tools-**](https://github.com/Avinashvstudio/Encryption-Decryption-Tools-) | Vite/React cipher lab (Caesar → educational RSA) |
-
----
-
-### Connect
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/vundakoti-avinash-489b2a249/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://drive.google.com/file/d/1pxEFufgYKVBYLFhT44j-5gH3tAPQwP-g/view?usp=drive_link" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Resume-PDF-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF" />
-  </a>
-  <a href="https://www.instagram.com/avinash_vundakoti/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:avinashvstudio@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
 
 ---
 
@@ -64,11 +61,3 @@ Recent focus: **biometrics / identity**, **mobile privacy**, **access control (R
 - **Mobile privacy** — permission flows, location/session telemetry, data minimization
 - Shipping **React + Node** and **Android / Kotlin** products with Firebase
 - Security hardening, clean UI, and production-ready polish
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Avinashvstudio&theme=dark&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Avinashvstudio&layout=compact&theme=dark&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
