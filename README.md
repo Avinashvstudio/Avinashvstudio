@@ -1,7 +1,12 @@
-<h1 align="center">Hey — I'm Avinash Vundakoti</h1>
+<h1 align="center">
+  Hey — I'm Avinash Vundakoti
+  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="32" alt="" />
+</h1>
 
 <p align="center">
-  Software developer · Web, Android &amp; AI systems · Building products end to end
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Software+developer+%C2%B7+Web%2C+Android+%26+AI;Biometrics+%26+on-device+ML;Mobile+privacy+%26+access+control;Building+products+end+to+end" alt="Typing tagline" />
+  </a>
 </p>
 
 <p align="center">
@@ -22,7 +27,9 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+</p>
 
 ### About
 
