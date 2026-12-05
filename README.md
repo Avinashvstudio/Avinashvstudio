@@ -14,7 +14,7 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="28" height="28" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://drive.google.com/file/d/1pxEFufgYKVBYLFhT44j-5gH3tAPQwP-g/view?usp=drive_link" target="_blank" rel="noreferrer">
+  <a href="https://drive.google.com/file/d/1TBydqS6areUyh6IuvoA3mo2CW-l3FMyX/view?usp=sharing" target="_blank" rel="noreferrer">
     <img src="https://cdn.simpleicons.org/googledrive/4285F4" width="28" height="28" alt="Resume" />
   </a>
   &nbsp;&nbsp;
