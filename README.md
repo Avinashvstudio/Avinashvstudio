@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vundakoti-avinash-489b2a249/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="28" height="28" alt="LinkedIn" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="28" height="28" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
   <a href="https://drive.google.com/file/d/1pxEFufgYKVBYLFhT44j-5gH3tAPQwP-g/view?usp=drive_link" target="_blank" rel="noreferrer">
